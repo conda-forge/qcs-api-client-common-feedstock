@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: qcs-api-client-common
-  version: "0.28.0"
+  version: "0.28.1"
 
 recipe:
   name: qcs-api-client-common-split
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://github.com/rigetti/qcs-api-client-rust/archive/refs/tags/common/v${{ version }}.tar.gz
-  sha256: 2fe07c7ce56614a00b5c6c4c58889a40108375d0de70b34a1c853302f7a907cf
+  sha256: 139b9b59a1b8bdaf76cc153db1e694760ecb6c6bb461e4e0caad2726c650c663
 
 build:
   number: 0
